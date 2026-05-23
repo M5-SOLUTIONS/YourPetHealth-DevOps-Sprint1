@@ -35,6 +35,10 @@ Execute no Azure CLI:
 chmod +x cria-vm.sh
 ```
 ```bash
+sed -i 's/\r$//' cria-vm.sh
+```
+
+```bash
 ./cria-vm.sh
 ```
 
