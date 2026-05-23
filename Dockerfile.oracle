@@ -1,0 +1,6 @@
+# Oracle XE 21c — imagem pública, sem necessidade de login
+# Mantida por Gerald Venzl (Oracle ACE Director)
+# https://hub.docker.com/r/gvenzl/oracle-xe
+FROM gvenzl/oracle-xe:21-slim
+
+EXPOSE 1521
