@@ -70,7 +70,7 @@ git clone https://github.com/M5-SOLUTIONS/YourPetHealth-DevOps-Sprint1
 ```
 
 ```bash
-cd DevOps-YourPetHealth-Sprint1
+cd YourPetHealth-DevOps-Sprint1
 ```
 
 ---
